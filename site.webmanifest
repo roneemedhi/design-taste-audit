@@ -1,0 +1,16 @@
+{
+ "name": "Design Taste Audit",
+ "short_name": "Design Taste Audit",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#F3EFFF",
+ "theme_color": "#F3EFFF",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
