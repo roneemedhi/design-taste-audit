@@ -10,7 +10,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#F3EFFF"><link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/archetype.css">
 <script src="https://auth.productbyronee.me/admin-check.js" defer></script>
 </head>
-<body class="arch-critique">
+<body class="arch-critique" v2-design-taste-audit">
 <a class="skip-link" href="#dashboard">Skip to dashboard</a>
 <div id="offline-banner" class="offline-banner" role="status" hidden>You are offline. The dashboard keeps working with your on-device data.</div>
 <div id="app-error" class="app-error" role="alert" hidden></div>
@@ -26,6 +26,7 @@
 <span class="badge" id="admin-badge" hidden>Admin</span>
 </div></div></header>
 <main class="wrap">
+<div class="v2-banner" aria-hidden="true">THE CRITIQUE · ISSUE 01 · DESIGN, NOT DECORATION</div>
 <section class="hero">
 <div><p class="eyebrow">Free AI dashboard · No sign-up · On-device</p>
 <h1>Make AI-built sites look designed, not generated</h1><p class="lede">AI sites look generic, weak hierarchy, random colour, motion without purpose. Score your page, get a before-after fix plan in minutes.</p>
@@ -46,6 +47,8 @@
 <a class="btn" href="https://productbyronee.me" rel="noopener">Premium help, enquiry only</a></div></div>
 <div class="card span12"><h2>Detail table</h2><div style="overflow-x:auto"><table><thead><tr><th>Item</th><th>Value</th><th>Status</th><th>Next step</th></tr></thead><tbody id="rows"></tbody></table></div></div>
 </section>
+<section id="about" class="grid"><div class="card span6"><h2>Who it helps</h2><p>Founders and indie builders. AI sites look generic, weak hierarchy, random colour, motion without purpose.</p><p class="muted">Competitors and alternatives: Design audit tools, UI kits, AI site builders. Gap this fills: Taste scoring tied to concrete fix order, not templates.</p></div>
+<div class="card span6"><h2>Honest limits</h2><p>Free planning tool, not professional advice. Scores are decision aids from your inputs, verify important decisions with real data, evals and qualified experts. No payments in this app, premium help is enquiry-only.</p></div></section>
 <section id="atlas" class="card" aria-label="AI Concept Atlas">
 <h2 data-i18n="atlas">AI Concept Atlas</h2>
 <p class="muted">Every AI term from the sprint taxonomy, searchable in this app. Plain-English definition, why it matters, example, risk and related terms for each entry. Coverage counter below is live.</p>
@@ -54,8 +57,6 @@
 <button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button></div>
 <p id="atlas-count" class="muted" role="status"></p><div class="termgrid" id="terms"></div>
 </section>
-<section id="about" class="grid"><div class="card span6"><h2>Who it helps</h2><p>Founders and indie builders. AI sites look generic, weak hierarchy, random colour, motion without purpose.</p><p class="muted">Competitors and alternatives: Design audit tools, UI kits, AI site builders. Gap this fills: Taste scoring tied to concrete fix order, not templates.</p></div>
-<div class="card span6"><h2>Honest limits</h2><p>Free planning tool, not professional advice. Scores are decision aids from your inputs, verify important decisions with real data, evals and qualified experts. No payments in this app, premium help is enquiry-only.</p></div></section>
 </main>
 <dialog id="concept" aria-label="Concept detail"><div id="concept-body"></div>
 <form method="dialog"><button class="btn primary" style="margin-top:16px">Close</button></form></dialog>

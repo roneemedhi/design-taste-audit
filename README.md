@@ -36,5 +36,5 @@ https://productbyronee.me
 MIT
 
 
-## Design, v1.2.0
-Unique critique archetype with a live interactive stage (Critique canvas), distinct navigation, hero, dashboard composition, chart style and motion. Free, on-device, no payments.
+## Design, v2.0.0
+Bespoke design system: editorial magazine critique, serif masthead, red annotations, newspaper rules. Anti-slop art direction, distinct first-viewport silhouette and page architecture, purposeful motion with reduced-motion support, dark/light, English/Hindi/Spanish.
