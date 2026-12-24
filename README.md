@@ -2,8 +2,8 @@
 
 Make AI-built sites look designed, not generated.
 
-## Live Production App
-https://designtaste.productbyronee.me/
+🚀 **Live Interactive Demo:** [Launch App](https://designtaste.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Who it helps
 Founders and indie builders. AI sites look generic, weak hierarchy, random colour, motion without purpose.
@@ -28,9 +28,6 @@ Alternatives: Design audit tools, UI kits, AI site builders. Gap: Taste scoring 
 
 ## Success metrics and kill criteria
 Activation: dashboard interaction rate. Retention: repeat visits in 30 days. Willingness-to-pay signal: premium enquiries. Kill or pivot if no repeat use or enquiries after distribution.
-
-## Full Executive Portfolio
-https://productbyronee.me
 
 ## Licence
 MIT
