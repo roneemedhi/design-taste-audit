@@ -1,37 +1,51 @@
 # Design Taste Audit
 
-Make AI-built sites look designed, not generated.
+> Audit AI-built websites for hierarchy, colour, typography, spacing, motion and mobile polish.
+
+AI-built sites often look generated rather than designed, with weak hierarchy and motion without purpose. This audit scores taste and turns it into a concrete fix order.
 
 🚀 **Live Interactive Demo:** [Launch App](https://designtaste.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-## Who it helps
-Founders and indie builders. AI sites look generic, weak hierarchy, random colour, motion without purpose.
+![Design Taste Audit live demo home screen](docs/preview-desktop.jpg)
 
-## What it does
-- Dashboard with live inputs, score, KPI cards, chart, detail table, recommendations, saved on-device state and report export.
-- Searchable AI Concept Atlas with 710 AI terms across 12 categories, plain-English definition, why it matters, example, risk and related terms.
-- Contextual concept chips, English/Hindi/Spanish UI switcher, dark/light mode, reduced-motion support, responsive mobile-first layout.
-- Free to use, no sign-up, no payments. Premium help is enquiry-only via the portfolio below.
+## Overview
 
-## Run locally
-Open `index.html` through any static server, for example `python3 -m http.server 8000`, then visit http://localhost:8000.
+An interactive audit dashboard with live inputs, scores, charts and recommendations, plus a searchable AI Concept Atlas of 710 terms across 12 categories. State is saved on-device and reports can be exported.
 
-## Engineering
-Architecture, threat model, SLOs, runbook and an honest concept-by-concept map (implemented vs platform vs not applicable) live in [ENGINEERING.md](ENGINEERING.md). Static site, no backend, no database, no secrets.
+## Who it is for
 
-## Test
-`npm test`
+Founders and indie builders who want an AI-built site to look designed, not generated.
 
-## Competitors and gap
-Alternatives: Design audit tools, UI kits, AI site builders. Gap: Taste scoring tied to concrete fix order, not templates.
+## Key Capabilities
 
-## Success metrics and kill criteria
-Activation: dashboard interaction rate. Retention: repeat visits in 30 days. Willingness-to-pay signal: premium enquiries. Kill or pivot if no repeat use or enquiries after distribution.
+- Audit hierarchy, colour, typography, spacing, motion and mobile polish.
+- Review scores, KPI cards, charts and a detail table, with recommendations and report export.
+- Search the AI Concept Atlas for plain-English definitions, examples, risks and related terms.
+- Switch the interface between English, Hindi and Spanish, with dark and light modes and reduced-motion support.
+
+## Tech Stack
+
+Static HTML, CSS and JavaScript. No backend, no database and no runtime dependencies in `package.json`.
+
+## Quickstart
+
+```bash
+npm start
+```
+
+Then open http://localhost:8000
+
+Run the tests with:
+
+```bash
+npm test
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, keep changes focused, and describe how you tested them. Never commit secrets, API keys or personal information.
 
 ## Licence
-MIT
 
-
-## Design, v2.0.0
-Bespoke design system: editorial magazine critique, serif masthead, red annotations, newspaper rules. Anti-slop art direction, distinct first-viewport silhouette and page architecture, purposeful motion with reduced-motion support, dark/light, English/Hindi/Spanish.
+MIT, see [LICENSE](LICENSE).
