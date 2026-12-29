@@ -9,6 +9,8 @@ AI-built sites often look generated rather than designed, with weak hierarchy an
 
 ![Design Taste Audit live demo home screen](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 An interactive audit dashboard with live inputs, scores, charts and recommendations, plus a searchable AI Concept Atlas of 710 terms across 12 categories. State is saved on-device and reports can be exported.
