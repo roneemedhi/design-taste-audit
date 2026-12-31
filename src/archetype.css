@@ -62,7 +62,7 @@
 .shelves{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:14px}
 .shelf-card{position:relative;text-align:left;border:1px solid var(--line);border-bottom:6px solid var(--line);background:var(--surface);color:var(--ink);border-radius:14px;padding:20px 16px 16px;cursor:pointer;display:flex;flex-direction:column;gap:7px;min-height:160px}
 .shelf-card.on{border-color:var(--accent);border-bottom-color:var(--accent)}
-.shelf-badge{position:absolute;top:12px;right:12px;background:var(--accent);color:var(--accent-ink);font-weight:900;border-radius:999px;padding:3px 10px}
+.shelf-badge{position:absolute;top:48px;right:12px;background:var(--accent);color:var(--accent-ink);font-weight:900;border-radius:999px;padding:3px 10px}
 .shelf-add{margin-top:auto;font-weight:800;color:var(--muted)}
 .tray{margin-top:16px;border:2px dashed var(--accent);border-radius:14px;padding:14px 16px}
 .blueprint{display:grid;gap:10px}
@@ -144,3 +144,10 @@ main.wrap{max-width:1120px}.v2-banner{text-align:center;letter-spacing:.28em;fon
 @media(max-width:480px){.brand{letter-spacing:.02em}.v2-banner{letter-spacing:.14em}header .wrap{padding:0 12px}}
 
 @media(max-width:900px){#dashboard .span4,#dashboard .span8,#dashboard .span12{grid-column:span 12!important}}
+
+/* audit contrast fix, 31 Dec 2026 */
+.ba-after{background:#8f1d12!important;color:#ffffff!important}
+footer a{display:inline-flex;align-items:center;min-height:44px;padding:6px 2px}
+
+/* pin overlap fix, 31 Dec 2026 */
+@media (max-width:760px){.ba-wrap,.stage-body{min-height:420px}.ba-before .pin{left:6%!important}.ba-before .pin:nth-child(2){top:48px!important}.ba-before .pin:nth-child(3){top:104px!important}.ba-before .pin:nth-child(4){top:160px!important}.ba-before .pin:nth-child(5){top:216px!important}.ba-before .pin:nth-child(6){top:272px!important}.ba-before .pin:nth-child(7){top:328px!important}.ba-after{padding-left:38%}}

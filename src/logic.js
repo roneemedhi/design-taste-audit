@@ -88,8 +88,10 @@ export const CONFIG={
   "responsive design"
  ]
 }
-export function clamp(x,lo,hi){return Math.min(hi,Math.max(lo,x))}
-export function compute(v){
+export function clamp(x,lo,hi){const n=Number(x);return Math.min(hi,Math.max(lo,Number.isFinite(n)?n:lo))}
+// Numeric inputs are limited to 0 to 1,000,000 unless a tighter range is stated.
+export function clampNumber(value,min=0,max=1000000){return clamp(value,min,max)}
+export function compute(input){const v={...(input||{})};for(const f of CONFIG.fields){if(f.t==='select'){if(!f.o.includes(v[f.k]))v[f.k]=f.d;}else v[f.k]=clampNumber(v[f.k]??f.d,f.mn??0,f.mx??1000000);}
 const score=Math.round(v.hierarchy*.25+v.colour*.2+v.type*.2+v.spacing*.15+v.motion*.1+v.mobile*.1);
 const dims=[['Hierarchy',v.hierarchy],['Colour',v.colour],['Typography',v.type],['Spacing',v.spacing],['Motion',v.motion],['Mobile',v.mobile]].sort((a,b)=>a[1]-b[1]);
 const rows=dims.map(d=>[d[0],d[1]+'/100',d[1]<50?'Fix first':d[1]<75?'Improve':'Keep','See recommendation']);
